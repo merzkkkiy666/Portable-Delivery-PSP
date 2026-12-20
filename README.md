@@ -6,7 +6,7 @@
 
 A delivery game for the PSP. Just you, a tiny truck and a snowy mountain town.
 
-Take a job at the terminal, load up and hit the road. Nothing’s tied down. Take a hairpin at 80 km/h and good luck finding your damn cargo. You only get paid for what you deliver.
+Take a job at the terminal, load up and hit the road. Easy on the turns, though. Your cargo has a habit of flying out of the truck bed!
 
 Stop for gas, grab a coffee and chat with the locals. Try not to freeze your ass off.
 
@@ -66,7 +66,7 @@ Report bugs in [Issues](https://github.com/merzkkkiy666/Portable-Delivery-PSP/is
 
 Игра про доставку на PSP. У тебя маленький грузовичок и целый город в заснеженных горах.
 
-Берёшь заказ в терминале, грузишься и едешь. В кузове ничего не закреплено. Влетел в поворот на 80 — и хрен знает, в каком сугробе теперь твой заказ. Платят только за то, что довёз.
+Берёшь заказ в терминале, грузишься и едешь. Аккуратнее с грузом, у него есть свойство вылетать из багажника!
 
 По пути можно заправиться, выпить кофе и поболтать с местными. Главное — задницу не отморозить.
 
