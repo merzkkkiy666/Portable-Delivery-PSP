@@ -10,7 +10,7 @@ Take a job at the terminal, load up and hit the road. Easy on the turns, though.
 
 Stop for gas, grab a coffee and chat with the locals. Try not to freeze your ass off.
 
-**English / Russian** · The demo will be posted in [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases).
+**[Download the PSP demo (ZIP)](https://github.com/merzkkkiy666/Portable-Delivery-PSP/archive/refs/heads/demo.zip)** · English / Russian
 
 ## Screenshots
 
@@ -26,8 +26,8 @@ Stop for gas, grab a coffee and chat with the locals. Try not to freeze your ass
 
 You need a PSP that runs homebrew and about 100 MB on the memory card.
 
-1. Download the game archive from [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases) (not "Source code").
-2. Copy the `PSP_PORTABLE_DELIVERY` folder to `PSP/GAME/` on the memory card.
+1. [Download the demo](https://github.com/merzkkkiy666/Portable-Delivery-PSP/archive/refs/heads/demo.zip) and unzip it.
+2. Open `Portable-Delivery-PSP-demo` and copy the entire `PSP_PORTABLE_DELIVERY` folder to `PSP/GAME/` on your memory card.
 3. Start the game from **Game → Memory Stick**.
 
 When updating, keep the `PDE_Save` files: that is your save.
@@ -70,7 +70,7 @@ Report bugs in [Issues](https://github.com/merzkkkiy666/Portable-Delivery-PSP/is
 
 По пути можно заправиться, выпить кофе и поболтать с местными. Главное — задницу не отморозить.
 
-**Русский / English** · Демку выложу в [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases).
+**[Скачать демку для PSP (ZIP)](https://github.com/merzkkkiy666/Portable-Delivery-PSP/archive/refs/heads/demo.zip)** · Русский / English
 
 ## Скриншоты
 
@@ -86,11 +86,11 @@ Report bugs in [Issues](https://github.com/merzkkkiy666/Portable-Delivery-PSP/is
 
 Нужна прошитая PSP и около 100 МБ на карте памяти.
 
-1. Скачайте архив с игрой в [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases) (не «Source code»).
-2. Скопируйте папку `PSP_PORTABLE_DELIVERY` в `PSP/GAME/` на карте памяти.
-3. Запустите игру: **Игра → Memory Stick**.
+1. [Скачай демку](https://github.com/merzkkkiy666/Portable-Delivery-PSP/archive/refs/heads/demo.zip) и распакуй архив.
+2. Открой `Portable-Delivery-PSP-demo` и скопируй папку `PSP_PORTABLE_DELIVERY` целиком в `PSP/GAME/` на карте памяти.
+3. Запусти игру через **Игра → Memory Stick**.
 
-При обновлении не удаляйте файлы `PDE_Save`, это сохранение.
+При обновлении не удаляй файлы `PDE_Save`, это сохранение.
 
 ## Управление
 
