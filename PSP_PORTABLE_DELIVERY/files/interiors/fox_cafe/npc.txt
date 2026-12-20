@@ -1,0 +1,2 @@
+PDNPC1 fox_cafe cafe_worker
+Nastya

@@ -1,0 +1,106 @@
+PDM1 5
+start 5 5
+Portable Delivery
+
+Driver
+Водитель
+Congratulations, you are hired!
+Вы приняты на работу!
+Hello!
+
+We are happy to welcome you to our team. From today you are a driver at Portable Delivery.
+
+Your truck is ready. Good luck!
+Здравствуйте!
+
+Рады видеть вас в нашей команде. С сегодняшнего дня вы водитель Portable Delivery.
+
+Ваш грузовик готов. Удачи!
+start 15 15
+Portable Delivery
+
+Driver
+Водитель
+How to drive your truck
+Управление транспортом
+In the truck:
+
+X - gas
+Square - brake and reverse
+R - handbrake
+Circle - headlights
+Triangle - get out
+
+On foot:
+
+X - talk, enter a building
+Triangle - get in the truck
+L and R - turn the camera
+
+START opens this terminal: messages, orders, map and inventory.
+В грузовике:
+
+X - газ
+Квадрат - тормоз и задний ход
+R - ручной тормоз
+Круг - фары
+Треугольник - выйти
+
+Пешком:
+
+X - поговорить, войти в здание
+Треугольник - сесть в грузовик
+L и R - повернуть камеру
+
+START открывает этот терминал: сообщения, заказы, карта и инвентарь.
+low_energy 5 5
+Portable Delivery
+
+Driver
+Водитель
+You are getting tired
+Вы устали
+Your energy is low.
+
+A tired driver freezes twice as fast outside. With no energy left, you will not get warm anywhere.
+
+Coffee and energy drinks give you energy. Buy them in shops and cafes and use them in the Inventory tab.
+У вас мало энергии.
+
+Уставший водитель замерзает на улице в два раза быстрее. Без энергии вы не согреетесь нигде.
+
+Кофе и энергетики восстанавливают силы. Покупайте их в магазине и кофейне, а используйте во вкладке Inventory.
+low_fuel 5 5
+Portable Delivery
+
+Driver
+Водитель
+You are running low on fuel
+Мало топлива
+There is less than a quarter of the tank left.
+
+The truck is weaker now and the heater works worse. When the tank is almost empty, the heater stops and you start to freeze in the cab.
+
+Park at the pumps of a fuel station and talk to the attendant. Stations are marked on the map. Fuel is cheapest in the morning.
+Осталось меньше четверти бака.
+
+Грузовик едет слабее, а печка греет хуже. Когда бак почти пуст, печка выключится и вы начнёте замерзать в кабине.
+
+Поставьте грузовик у колонок и поговорите с заправщиком. Заправки отмечены на карте. Утром топливо дешевле.
+cold 5 5
+Portable Delivery
+
+Driver
+Водитель
+Do not freeze!
+Не замёрзните!
+You have lost half of your warmth.
+
+Get into the truck or enter any building to warm up. At night and in a blizzard you freeze faster.
+
+Cigarettes and vodka stop the cold for a short time.
+Вы потеряли половину тепла.
+
+Сядьте в грузовик или зайдите в любое здание, чтобы согреться. Ночью и в метель вы замерзаете быстрее.
+
+Сигареты и водка на время защищают от холода.

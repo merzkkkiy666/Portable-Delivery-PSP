@@ -1,0 +1,592 @@
+{
+  "schema": 1,
+  "assetRevision": 2,
+  "items": [
+    {
+      "id": "blue_drum",
+      "name": "Blue Drum",
+      "mesh": "cargo_blue_drum.ply",
+      "texture": "cargo_blue_drum.png",
+      "preview": "cargo_blue_drum_preview.png",
+      "size": [
+        0.6000000238418579,
+        0.8686957359313965,
+        0.5108895301818848
+      ],
+      "colliderCenter": [
+        -5.960464477539063e-08,
+        0.0,
+        -0.0
+      ],
+      "colliderSize": [
+        0.6000000238418579,
+        0.8686957359313965,
+        0.5108895301818848
+      ],
+      "suggestedMassKg": 18,
+      "triangles": 240,
+      "vertices": 124,
+      "runtimeVertices": 720,
+      "sourceTriangles": 240,
+      "sourceVertices": 124,
+      "materials": 1,
+      "sourceMaterials": 2,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 8.74934438018507,
+      "fitsAcross": 2,
+      "fitsAlong": 3,
+      "source": "Blue Drum Single Object.fbx",
+      "sourceSha256": "db151af17007fa35795477deca34edf80facd21a9c7c66fe41f90a9b7498c1dd",
+      "changes": []
+    },
+    {
+      "id": "gas_cylinder",
+      "name": "Gas Cylinder",
+      "mesh": "cargo_gas_cylinder.ply",
+      "texture": "cargo_gas_cylinder.png",
+      "preview": "cargo_gas_cylinder_preview.png",
+      "size": [
+        0.6000003814697266,
+        1.048013687133789,
+        0.5678513050079346
+      ],
+      "colliderCenter": [
+        9.5367431640625e-07,
+        0.0,
+        1.4901161193847656e-08
+      ],
+      "colliderSize": [
+        0.6000003814697266,
+        1.048013687133789,
+        0.5678513050079346
+      ],
+      "suggestedMassKg": 16,
+      "triangles": 584,
+      "vertices": 302,
+      "runtimeVertices": 1752,
+      "sourceTriangles": 584,
+      "sourceVertices": 302,
+      "materials": 1,
+      "sourceMaterials": 3,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 19.91770730278831,
+      "fitsAcross": 2,
+      "fitsAlong": 3,
+      "source": "Gas cylinder.fbx",
+      "sourceSha256": "05d48e1ca7bb83c4193dc52b27094b76c5d207b5a7d43b6149202ee28a3413c3",
+      "changes": []
+    },
+    {
+      "id": "washing_machine",
+      "name": "Washing Machine",
+      "mesh": "cargo_washing_machine.ply",
+      "texture": "cargo_washing_machine.png",
+      "preview": "cargo_washing_machine_preview.png",
+      "size": [
+        0.7229213714599609,
+        0.9166700839996338,
+        0.8899998664855957
+      ],
+      "colliderCenter": [
+        0.0,
+        -4.470348358154297e-08,
+        -0.0
+      ],
+      "colliderSize": [
+        0.7229213714599609,
+        0.9166700839996338,
+        0.8899998664855957
+      ],
+      "suggestedMassKg": 45,
+      "triangles": 203,
+      "vertices": 112,
+      "runtimeVertices": 609,
+      "sourceTriangles": 259,
+      "sourceVertices": 145,
+      "materials": 1,
+      "sourceMaterials": 3,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 20.550480485832747,
+      "fitsAcross": 1,
+      "fitsAlong": 2,
+      "source": "Automatic Washing Machine.fbx",
+      "sourceSha256": "08872661ecc314dcdf0df48f1dd79efde3dcb7390f01abd9dd91b719ea84f5d0",
+      "changes": [
+        "Closed the door; removed the opaque-door-hidden inner drum (56 triangles)."
+      ]
+    },
+    {
+      "id": "fridge",
+      "name": "Fridge",
+      "mesh": "cargo_fridge.ply",
+      "texture": "cargo_fridge.png",
+      "preview": "cargo_fridge_preview.png",
+      "size": [
+        0.7861518859863281,
+        1.5131199359893799,
+        0.8899999260902405
+      ],
+      "colliderCenter": [
+        -1.9073486328125e-06,
+        0.0,
+        -0.0
+      ],
+      "colliderSize": [
+        0.7861518859863281,
+        1.5131199359893799,
+        0.8899999260902405
+      ],
+      "suggestedMassKg": 40,
+      "triangles": 324,
+      "vertices": 192,
+      "runtimeVertices": 972,
+      "sourceTriangles": 324,
+      "sourceVertices": 192,
+      "materials": 1,
+      "sourceMaterials": 4,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 8.114596758394148,
+      "fitsAcross": 1,
+      "fitsAlong": 2,
+      "source": "ps1-fridge-3/source/fridge 3.fbx",
+      "sourceSha256": "978dce2105b2eff16743162d89ce796eb6aa92231b536f644e9f62dfeb51da0c",
+      "changes": []
+    },
+    {
+      "id": "girly_suitcase",
+      "name": "Girly Suitcase",
+      "mesh": "cargo_girly_suitcase.ply",
+      "texture": "cargo_girly_suitcase.png",
+      "preview": "cargo_girly_suitcase_preview.png",
+      "size": [
+        0.6479993820190431,
+        0.43373315334320073,
+        0.165779185295105
+      ],
+      "colliderCenter": [
+        0.0,
+        3.218650817871094e-07,
+        -0.0
+      ],
+      "colliderSize": [
+        0.6479993820190431,
+        0.43373315334320073,
+        0.165779185295105
+      ],
+      "suggestedMassKg": 7,
+      "triangles": 200,
+      "vertices": 104,
+      "runtimeVertices": 600,
+      "sourceTriangles": 208,
+      "sourceVertices": 108,
+      "materials": 1,
+      "sourceMaterials": 1,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": false,
+      "uniformScaleFromSource": 19.327077958002377,
+      "fitsAcross": 2,
+      "fitsAlong": 11,
+      "source": "Girly_Suitcase_03.fbx",
+      "sourceSha256": "dd4f354996d6d082d66c0fd2c88afb61fe7de5129da3197726063398e307bf66",
+      "changes": [
+        "v02 preview trial: uniformly scaled by 1.35 relative to v01."
+      ]
+    },
+    {
+      "id": "army_suitcase",
+      "name": "Army Suitcase",
+      "mesh": "cargo_army_suitcase.ply",
+      "texture": "cargo_army_suitcase.png",
+      "preview": "cargo_army_suitcase_preview.png",
+      "size": [
+        0.6479993820190431,
+        0.4344058513641358,
+        0.165779185295105
+      ],
+      "colliderCenter": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "colliderSize": [
+        0.6479993820190431,
+        0.4344058513641358,
+        0.165779185295105
+      ],
+      "suggestedMassKg": 9,
+      "triangles": 200,
+      "vertices": 104,
+      "runtimeVertices": 600,
+      "sourceTriangles": 208,
+      "sourceVertices": 108,
+      "materials": 1,
+      "sourceMaterials": 1,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": false,
+      "uniformScaleFromSource": 19.327077958002377,
+      "fitsAcross": 2,
+      "fitsAlong": 11,
+      "source": "Army_Suitcase_02.fbx",
+      "sourceSha256": "623c1e228c5b6984bd4b9e1604910d188f1efca0b788b231e7c7d0a268c2dcbd",
+      "changes": [
+        "v02 preview trial: uniformly scaled by 1.35 relative to v01."
+      ]
+    },
+    {
+      "id": "royal_suitcase",
+      "name": "Royal Suitcase",
+      "mesh": "cargo_royal_suitcase.ply",
+      "texture": "cargo_royal_suitcase.png",
+      "preview": "cargo_royal_suitcase_preview.png",
+      "size": [
+        0.6479993820190431,
+        0.43443610668182375,
+        0.1657790243625641
+      ],
+      "colliderCenter": [
+        0.0,
+        3.218650817871094e-07,
+        8.046627044677735e-08
+      ],
+      "colliderSize": [
+        0.6479993820190431,
+        0.43443610668182375,
+        0.1657790243625641
+      ],
+      "suggestedMassKg": 8,
+      "triangles": 200,
+      "vertices": 104,
+      "runtimeVertices": 600,
+      "sourceTriangles": 208,
+      "sourceVertices": 108,
+      "materials": 1,
+      "sourceMaterials": 2,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 19.327077958002377,
+      "fitsAcross": 2,
+      "fitsAlong": 11,
+      "source": "Royal_Suitcase_01.fbx",
+      "sourceSha256": "d4458445df499472dbb714ea4eb1a4c749212f804bd3bd3e161b63c79c22bd92",
+      "changes": [
+        "v02 preview trial: uniformly scaled by 1.35 relative to v01."
+      ]
+    },
+    {
+      "id": "luggage_white",
+      "name": "White Luggage",
+      "mesh": "cargo_luggage_white.ply",
+      "texture": "cargo_luggage_white.png",
+      "preview": "cargo_luggage_white_preview.png",
+      "size": [
+        0.5799999237060547,
+        1.2534077167510986,
+        0.294461727142334
+      ],
+      "colliderCenter": [
+        0.0,
+        -0.12039276957511902,
+        -2.384185791015625e-07
+      ],
+      "colliderSize": [
+        0.5799999237060547,
+        1.012622356414795,
+        0.294461727142334
+      ],
+      "suggestedMassKg": 12,
+      "triangles": 352,
+      "vertices": 184,
+      "runtimeVertices": 1056,
+      "sourceTriangles": 352,
+      "sourceVertices": 184,
+      "materials": 1,
+      "sourceMaterials": 3,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 18.740190357428727,
+      "fitsAcross": 2,
+      "fitsAlong": 6,
+      "source": "psx-luggage/source/Suitecases.fbx",
+      "sourceSha256": "74d66dfcba8919b74ee9c3cec7cd0b10ca3e1c39db41863e26f75e5bb6e8a4c9",
+      "changes": []
+    },
+    {
+      "id": "luggage_blue",
+      "name": "Blue Luggage",
+      "mesh": "cargo_luggage_blue.ply",
+      "texture": "cargo_luggage_blue.png",
+      "preview": "cargo_luggage_blue_preview.png",
+      "size": [
+        0.5799999237060547,
+        1.2534067630767822,
+        0.294461727142334
+      ],
+      "colliderCenter": [
+        0.0,
+        -0.12039259076118469,
+        2.384185791015625e-07
+      ],
+      "colliderSize": [
+        0.5799999237060547,
+        1.0126214027404785,
+        0.294461727142334
+      ],
+      "suggestedMassKg": 12,
+      "triangles": 352,
+      "vertices": 184,
+      "runtimeVertices": 1056,
+      "sourceTriangles": 352,
+      "sourceVertices": 184,
+      "materials": 1,
+      "sourceMaterials": 3,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 18.740172311896618,
+      "fitsAcross": 2,
+      "fitsAlong": 6,
+      "source": "psx-luggage/source/Suitecases.fbx",
+      "sourceSha256": "74d66dfcba8919b74ee9c3cec7cd0b10ca3e1c39db41863e26f75e5bb6e8a4c9",
+      "changes": []
+    },
+    {
+      "id": "luggage_red",
+      "name": "Red Luggage",
+      "mesh": "cargo_luggage_red.ply",
+      "texture": "cargo_luggage_red.png",
+      "preview": "cargo_luggage_red_preview.png",
+      "size": [
+        0.5800004005432129,
+        1.253406286239624,
+        0.2944614887237549
+      ],
+      "colliderCenter": [
+        2.384185791015625e-07,
+        -0.1203925609588623,
+        1.1920928955078125e-07
+      ],
+      "colliderSize": [
+        0.5800004005432129,
+        1.0126211643218994,
+        0.2944614887237549
+      ],
+      "suggestedMassKg": 12,
+      "triangles": 352,
+      "vertices": 184,
+      "runtimeVertices": 1056,
+      "sourceTriangles": 352,
+      "sourceVertices": 184,
+      "materials": 1,
+      "sourceMaterials": 3,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 18.740167800519018,
+      "fitsAcross": 2,
+      "fitsAlong": 6,
+      "source": "psx-luggage/source/Suitecases.fbx",
+      "sourceSha256": "74d66dfcba8919b74ee9c3cec7cd0b10ca3e1c39db41863e26f75e5bb6e8a4c9",
+      "changes": []
+    },
+    {
+      "id": "luggage_skyblue",
+      "name": "Sky Blue Luggage",
+      "mesh": "cargo_luggage_skyblue.ply",
+      "texture": "cargo_luggage_skyblue.png",
+      "preview": "cargo_luggage_skyblue_preview.png",
+      "size": [
+        0.5799999237060547,
+        1.1397053003311157,
+        0.3429773449897766
+      ],
+      "colliderCenter": [
+        0.0,
+        -0.04242223501205444,
+        2.9802322387695312e-08
+      ],
+      "colliderSize": [
+        0.5799999237060547,
+        0.9354535341262817,
+        0.3429773449897766
+      ],
+      "suggestedMassKg": 12,
+      "triangles": 352,
+      "vertices": 184,
+      "runtimeVertices": 1056,
+      "sourceTriangles": 352,
+      "sourceVertices": 184,
+      "materials": 1,
+      "sourceMaterials": 3,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 18.41696055719585,
+      "fitsAcross": 2,
+      "fitsAlong": 5,
+      "source": "psx-luggage/source/Suitecases.fbx",
+      "sourceSha256": "74d66dfcba8919b74ee9c3cec7cd0b10ca3e1c39db41863e26f75e5bb6e8a4c9",
+      "changes": []
+    },
+    {
+      "id": "deadbody_l2",
+      "name": "DeadBody L2",
+      "mesh": "cargo_deadbody_l2.ply",
+      "texture": "cargo_deadbody.png",
+      "preview": "cargo_deadbody_l2_preview.png",
+      "size": [
+        0.47547340393066406,
+        0.39232921600341797,
+        1.7200000286102295
+      ],
+      "colliderCenter": [
+        -9.5367431640625e-07,
+        0.0,
+        -0.0
+      ],
+      "colliderSize": [
+        0.47547340393066406,
+        0.39232921600341797,
+        1.7200000286102295
+      ],
+      "suggestedMassKg": 55,
+      "triangles": 362,
+      "vertices": 183,
+      "runtimeVertices": 1086,
+      "sourceTriangles": 362,
+      "sourceVertices": 183,
+      "materials": 1,
+      "sourceMaterials": 1,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": false,
+      "uniformScaleFromSource": 36.689554425673826,
+      "fitsAcross": 2,
+      "fitsAlong": 1,
+      "source": "DeadBody_L2.fbx",
+      "sourceSha256": "86657d5e8cd59b5c232a77dd2b7cb3e9ce17c943c07a3fb948837923e38b93dc",
+      "changes": [
+        "Laid the model lengthwise; its longest axis is now truck Z."
+      ]
+    },
+    {
+      "id": "medkit",
+      "name": "Medkit",
+      "mesh": "cargo_medkit.ply",
+      "texture": "cargo_medkit.png",
+      "preview": "cargo_medkit_preview.png",
+      "size": [
+        0.41999998688697815,
+        0.5589966773986816,
+        0.4557156562805176
+      ],
+      "colliderCenter": [
+        0.0,
+        2.384185791015625e-07,
+        2.384185791015625e-07
+      ],
+      "colliderSize": [
+        0.41999998688697815,
+        0.5589966773986816,
+        0.4557156562805176
+      ],
+      "suggestedMassKg": 4,
+      "triangles": 252,
+      "vertices": 132,
+      "runtimeVertices": 756,
+      "sourceTriangles": 252,
+      "sourceVertices": 132,
+      "materials": 1,
+      "sourceMaterials": 1,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": false,
+      "uniformScaleFromSource": 8.771813551225174,
+      "fitsAcross": 3,
+      "fitsAlong": 4,
+      "source": "medkit.fbx",
+      "sourceSha256": "0154b53e485d719bd6af077a4cef606e6ce3e2be51682edd33d2a1e5bde513c6",
+      "changes": []
+    },
+    {
+      "id": "radio",
+      "name": "Radio",
+      "mesh": "cargo_radio.ply",
+      "texture": "cargo_radio.png",
+      "preview": "cargo_radio_preview.png",
+      "size": [
+        0.6300000250339508,
+        0.3936561495065689,
+        0.14630180597305298
+      ],
+      "colliderCenter": [
+        4.470348358154297e-08,
+        0.0,
+        -8.940696716308594e-08
+      ],
+      "colliderSize": [
+        0.6300000250339508,
+        0.3936561495065689,
+        0.14630180597305298
+      ],
+      "suggestedMassKg": 3,
+      "triangles": 422,
+      "vertices": 215,
+      "runtimeVertices": 1266,
+      "sourceTriangles": 430,
+      "sourceVertices": 219,
+      "materials": 1,
+      "sourceMaterials": 2,
+      "textureSize": [
+        256,
+        256
+      ],
+      "textureBaked": true,
+      "uniformScaleFromSource": 17.37254270550664,
+      "fitsAcross": 2,
+      "fitsAlong": 12,
+      "source": "psx-radio-2/source/Radio 2.fbx",
+      "sourceSha256": "818bfab357bf70dbfe9a54a91831693fd483a478649a29b0844729d148efe4c2",
+      "changes": [
+        "v02 preview trial: uniformly scaled by 1.5 relative to v01."
+      ]
+    }
+  ]
+}

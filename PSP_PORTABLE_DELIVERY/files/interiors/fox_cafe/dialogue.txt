@@ -1,0 +1,72 @@
+PDD1
+NAME
+Nastya
+Настя
+GREET 2
+PHRASE 1
+Oh, hey!
+Ой, привет!
+PHRASE 1
+Hiii!
+Приветик!
+STORY 5
+ORDER 1
+PHRASE 5
+I've never seen you here before... Who are you?
+Я тебя раньше не видела... Кто ты?
+Ohh, I get it! You're the new delivery guy! I'm Nastya! This is my coffee shop!
+Ааа, поняла! Ты новый доставщик! А я - Настя! Это моя кофейня!
+You can always drop by for a cup of coffee.
+Ты всегда можешь заскочить ко мне на чашечку кофе.
+Coffee wakes you up way better than those eNeRgY dRiNkS!
+Кофе бодрит гораздо лучше, чем эти эНеРгЕтИкИ!
+Ewww! Who even drinks that stuff?! If you care about your health at all, never touch them!
+Фууу! Кто вообще пьет эту гадость?! Если тебе не плевать на свое здоровье, лучше никогда их не пей!
+ORDER 2
+PHRASE 5
+How are you not scared, driving back and forth day and night...
+И как тебе только не страшно и днем, и ночью ездить туда-сюда...
+And in this cold, too...
+Еще и в этот холод...
+I try not to leave this place at all. Especially at night!
+Я вообще стараюсь отсюда не вылезать. Особенно по ночам!
+You know, I love horror movies, but afterwards I start seeing things...
+Знаешь, я так люблю смотреть ужастики, но после них мне начинает мерещиться всякое...
+You have no idea how scary it is to sit here alone after that...
+Ты не представляешь, как после этого страшно сидеть тут одной...
+ORDER 3
+PHRASE 3
+You know, I used to at least go out to the bar sometimes...
+Знаешь, раньше я хотя бы иногда выбиралась в бар...
+We'd hang out with Kolya and Nikita. It was so much fun!
+Мы собирались вместе с Колей и Никитой. Было так весело!
+Until it wasn't... Too bad not everyone can hold their liquor!
+До поры до времени... Жаль, конечно, что не все умеют пить!
+ORDER 4
+PHRASE 5
+Honestly, I really miss the days when we used to have fun.
+На самом деле, я так скучаю по тем временам, когда мы веселились.
+I loved hanging out with the guys, especially Nikita...
+Мне нравилось проводить время с ребятами, особенно с Никитой...
+He's actually not as bad as a lot of people think.
+На самом деле, он не такой плохой, как многие думают.
+His problem is he drinks all the time, and he can't hold his liquor at all!
+Его проблема в том, что он все время пьет, а пить он совсем не умеет!
+Or keep his mouth shut!
+Равно как и держать свой язык за зубами!
+ORDER 5
+PHRASE 3
+By the way, do you go to the bar a lot? How are things there?
+Кстати, ты часто бываешь в баре? Как там вообще?
+I'd love to go back there.
+Я бы с радостью снова туда сходила.
+But until HE apologizes, I'm not setting foot in there!!!
+Но пока ОН не извинится - я туда ни ногой!!!
+BYE 0
+PAYMENT 1
+PHRASE 2
+Well, well... *itemname.
+Так-так... *itemname.
+That will be *itemprice.
+Это будет стоить *itemprice.
+END

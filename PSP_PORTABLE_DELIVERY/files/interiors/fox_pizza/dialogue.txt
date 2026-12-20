@@ -1,0 +1,74 @@
+PDD1
+NAME
+Max
+Макс
+GREET 2
+PHRASE 1
+Hey, friend!
+Привет, друг!
+PHRASE 1
+Hello there!
+Здравствуй!
+STORY 5
+ORDER 1
+PHRASE 4
+Whoa! A customer?
+Ого! Посетитель?
+Oh, you're the delivery guy...
+А, ты доставщик...
+I'm Max. I work here.
+Я - Макс. Работаю здесь.
+You know, I can't even remember the last time anyone came in here.
+Знаешь, я уже и забыл, когда в последний раз кто-то сюда заходил.
+ORDER 2
+PHRASE 3
+The only thing that saves me from boredom is anime...
+Единственное, что спасает меня от скуки, - это аниме...
+I can binge a good anime for hours, especially the old-school hand-drawn ones!
+Я могу часами залипать на хорошую анимешку, особенно со старой рисовкой!
+There's nothing else to do at this job anyway. Besides you, hardly anyone comes in here.
+Все равно на этой работе больше нечего делать. Да и, кроме тебя, сюда особо никто не заходит.
+ORDER 3
+PHRASE 5
+Right now I'm in my Evangelion rewatch phase.
+Сейчас у меня период, когда я пересматриваю Евангелион.
+It's kind of a tradition for me. I rewatch it at least once a year.
+Знаешь, у меня это своего рода традиция. Хотя бы раз в году я его пересматриваю.
+If you haven't seen it, I totally recommend it! Best thing I've ever seen!
+Если ты не смотрел - очень советую! Просто лучшее, что я видел в своей жизни!
+Though I remember feeling kind of depressed after the first time...
+Правда, помню, после первого просмотра как-то депрессивно было...
+I suddenly realized how much I'm like the main character...
+Я вдруг осознал, что очень сильно похож на главного героя...
+ORDER 4
+PHRASE 3
+Have you ever tried to really understand someone else?
+Ты когда-нибудь пытался понять другого?
+Like, you know, everyone keeps saying they understand you, that they know what it's like...
+Ну типа, знаешь, все то и дело говорят, что понимают тебя, знают, каково это...
+But man, we can't even understand ourselves... let alone anyone else...
+Но, блин, мы не способны даже сами себя понять... Что уж говорить о других...
+ORDER 5
+PHRASE 4
+You know, for as long as I can remember, I've always been alone...
+Знаешь, а ведь сколько я себя помню, я всегда был один...
+Like, literally my whole life...
+Типа, ну прям всю свою жизнь...
+When you're lonely all the time, it... you know... eats you up inside...
+Когда ты постоянно одинок, то это, знаешь... съедает тебя изнутри...
+Please come by more often.
+Заходи ко мне почаще, пожалуйста.
+BYE 2
+PHRASE 1
+Bye-bye!
+Пока-пока!
+PHRASE 1
+See you!
+До встречи!
+PAYMENT 1
+PHRASE 2
+Well, well... *itemname.
+Так-так... *itemname.
+That will be *itemprice.
+Это будет стоить *itemprice.
+END

@@ -1,0 +1,1446 @@
+{
+  "schema": 1,
+  "sets": [
+    {
+      "number": 1,
+      "title": "Washing Machine \u00d72",
+      "note": "",
+      "items": [
+        {
+          "id": "washing_machine",
+          "position": [
+            0.0,
+            1.0918350419998168,
+            -0.21600006675720218
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7229213714599609,
+            0.9166700839996338,
+            0.8899998664855957
+          ],
+          "support": []
+        },
+        {
+          "id": "washing_machine",
+          "position": [
+            0.0,
+            1.0918350419998168,
+            -1.1509999332427978
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7229213714599609,
+            0.9166700839996338,
+            0.8899998664855957
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/01_perspective.png",
+      "top": "individual/01_top.png"
+    },
+    {
+      "number": 2,
+      "title": "Washing Machine + Fridge",
+      "note": "",
+      "items": [
+        {
+          "id": "fridge",
+          "position": [
+            0.0,
+            1.39005996799469,
+            -0.21600006675720218
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7861518859863281,
+            1.5131199359893799,
+            0.8899999260902405
+          ],
+          "support": []
+        },
+        {
+          "id": "washing_machine",
+          "position": [
+            0.0,
+            1.0918350419998168,
+            -1.1509999630451202
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7229213714599609,
+            0.9166700839996338,
+            0.8899998664855957
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/02_perspective.png",
+      "top": "individual/02_top.png"
+    },
+    {
+      "number": 3,
+      "title": "Blue Drum \u00d72",
+      "note": "",
+      "items": [
+        {
+          "id": "blue_drum",
+          "position": [
+            -0.3175000119209289,
+            1.0678478679656982,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000000238418579,
+            0.8686957359313965,
+            0.5108895301818848
+          ],
+          "support": []
+        },
+        {
+          "id": "blue_drum",
+          "position": [
+            0.317500011920929,
+            1.0678478679656982,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000000238418579,
+            0.8686957359313965,
+            0.5108895301818848
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/03_perspective.png",
+      "top": "individual/03_top.png"
+    },
+    {
+      "number": 4,
+      "title": "Blue Drum + Gas Cylinder",
+      "note": "",
+      "items": [
+        {
+          "id": "gas_cylinder",
+          "position": [
+            -0.3175000119209289,
+            1.1575068435668945,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        },
+        {
+          "id": "blue_drum",
+          "position": [
+            0.31750019073486335,
+            1.0678478679656982,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000000238418579,
+            0.8686957359313965,
+            0.5108895301818848
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/04_perspective.png",
+      "top": "individual/04_top.png"
+    },
+    {
+      "number": 5,
+      "title": "Gas Cylinder \u00d72",
+      "note": "",
+      "items": [
+        {
+          "id": "gas_cylinder",
+          "position": [
+            -0.31750019073486324,
+            1.1575068435668945,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        },
+        {
+          "id": "gas_cylinder",
+          "position": [
+            0.31750019073486335,
+            1.1575068435668945,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/05_perspective.png",
+      "top": "individual/05_top.png"
+    },
+    {
+      "number": 6,
+      "title": "Gas Cylinder \u00d73",
+      "note": "",
+      "items": [
+        {
+          "id": "gas_cylinder",
+          "position": [
+            -0.31750019073486324,
+            1.1575068435668945,
+            -0.33957434749603266
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        },
+        {
+          "id": "gas_cylinder",
+          "position": [
+            0.31750019073486335,
+            1.1575068435668945,
+            -0.33957434749603266
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        },
+        {
+          "id": "gas_cylinder",
+          "position": [
+            0.0,
+            1.1575068435668945,
+            -1.0274256525039673
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/06_perspective.png",
+      "top": "individual/06_top.png"
+    },
+    {
+      "number": 7,
+      "title": "Fridge \u00d72",
+      "note": "",
+      "items": [
+        {
+          "id": "fridge",
+          "position": [
+            0.0,
+            1.39005996799469,
+            -0.2160000369548798
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7861518859863281,
+            1.5131199359893799,
+            0.8899999260902405
+          ],
+          "support": []
+        },
+        {
+          "id": "fridge",
+          "position": [
+            0.0,
+            1.39005996799469,
+            -1.1509999630451202
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7861518859863281,
+            1.5131199359893799,
+            0.8899999260902405
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/07_perspective.png",
+      "top": "individual/07_top.png"
+    },
+    {
+      "number": 8,
+      "title": "Fridge + Gas Cylinder",
+      "note": "",
+      "items": [
+        {
+          "id": "fridge",
+          "position": [
+            0.0,
+            1.39005996799469,
+            -0.34957434749603267
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7861518859863281,
+            1.5131199359893799,
+            0.8899999260902405
+          ],
+          "support": []
+        },
+        {
+          "id": "gas_cylinder",
+          "position": [
+            0.0,
+            1.1575068435668945,
+            -1.17849996304512
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/08_perspective.png",
+      "top": "individual/08_top.png"
+    },
+    {
+      "number": 9,
+      "title": "DeadBody L2 \u00d72",
+      "note": "",
+      "items": [
+        {
+          "id": "deadbody_l2",
+          "position": [
+            -0.265,
+            0.8296646080017089,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        },
+        {
+          "id": "deadbody_l2",
+          "position": [
+            0.265,
+            0.8296646080017089,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/09_perspective.png",
+      "top": "individual/09_top.png"
+    },
+    {
+      "number": 10,
+      "title": "DeadBody L2 + Red Luggage",
+      "note": "",
+      "items": [
+        {
+          "id": "deadbody_l2",
+          "position": [
+            0.32,
+            0.8296646080017089,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        },
+        {
+          "id": "luggage_red",
+          "position": [
+            -0.32,
+            1.260203143119812,
+            -0.4
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5800004005432129,
+            1.253406286239624,
+            0.2944614887237549
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/10_perspective.png",
+      "top": "individual/10_top.png"
+    },
+    {
+      "number": 11,
+      "title": "DeadBody L2 \u00d72 + Radio",
+      "note": "Small item on bed floor at cab end.",
+      "items": [
+        {
+          "id": "deadbody_l2",
+          "position": [
+            -0.265,
+            0.8296646080017089,
+            -0.77
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        },
+        {
+          "id": "deadbody_l2",
+          "position": [
+            0.265,
+            0.8296646080017089,
+            -0.77
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        },
+        {
+          "id": "radio",
+          "position": [
+            0,
+            0.83032807,
+            0.176
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ],
+          "boundsSize": [
+            0.63,
+            0.39365614,
+            0.1463018
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/11_perspective.png",
+      "top": "individual/11_top.png"
+    },
+    {
+      "number": 12,
+      "title": "Medkit \u00d73",
+      "note": "",
+      "items": [
+        {
+          "id": "medkit",
+          "position": [
+            -0.4549999868869782,
+            0.9129983386993408,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            0.0,
+            0.9129983386993408,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            0.4549999868869782,
+            0.9129983386993408,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/12_perspective.png",
+      "top": "individual/12_top.png"
+    },
+    {
+      "number": 13,
+      "title": "Medkit \u00d72 + Army Suitcase",
+      "note": "Suitcase laid flat",
+      "items": [
+        {
+          "id": "medkit",
+          "position": [
+            -0.2274999934434891,
+            0.9129983386993408,
+            -0.39629707431793215
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            0.2274999934434891,
+            0.9129983386993408,
+            -0.39629707431793215
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        },
+        {
+          "id": "army_suitcase",
+          "position": [
+            0.0,
+            0.7163895926475524,
+            -0.9813578281402588
+          ],
+          "rotationDegrees": [
+            -90,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.6479993820190431,
+            0.165779185295105,
+            0.4344058513641358
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/13_perspective.png",
+      "top": "individual/13_top.png"
+    },
+    {
+      "number": 14,
+      "title": "DeadBody L2 \u00d72 + Girly Suitcase",
+      "note": "Small item on bed floor at cab end.",
+      "items": [
+        {
+          "id": "deadbody_l2",
+          "position": [
+            -0.265,
+            0.8296646080017089,
+            -0.77
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        },
+        {
+          "id": "deadbody_l2",
+          "position": [
+            0.265,
+            0.8296646080017089,
+            -0.77
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        },
+        {
+          "id": "girly_suitcase",
+          "position": [
+            0,
+            0.85036626,
+            0.176
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ],
+          "boundsSize": [
+            0.64799938,
+            0.43373316,
+            0.16577918
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/14_perspective.png",
+      "top": "individual/14_top.png"
+    },
+    {
+      "number": 15,
+      "title": "Red + Blue + Sky Blue + White Luggage",
+      "note": "",
+      "items": [
+        {
+          "id": "luggage_white",
+          "position": [
+            -0.3074999618530273,
+            1.2602038583755493,
+            -0.3720113275051117
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5799999237060547,
+            1.2534077167510986,
+            0.294461727142334
+          ],
+          "support": []
+        },
+        {
+          "id": "luggage_blue",
+          "position": [
+            0.3074999618530274,
+            1.260203381538391,
+            -0.3720113275051117
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5799999237060547,
+            1.2534067630767822,
+            0.294461727142334
+          ],
+          "support": []
+        },
+        {
+          "id": "luggage_red",
+          "position": [
+            -0.3074999618530273,
+            1.260203143119812,
+            -0.970730863571167
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5800004005432129,
+            1.253406286239624,
+            0.2944614887237549
+          ],
+          "support": []
+        },
+        {
+          "id": "luggage_skyblue",
+          "position": [
+            0.3075002002716065,
+            1.2033526501655578,
+            -0.970730863571167
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5799999237060547,
+            1.1397053003311157,
+            0.3429773449897766
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/15_perspective.png",
+      "top": "individual/15_top.png"
+    },
+    {
+      "number": 16,
+      "title": "Radio + Girly + Royal Suitcase",
+      "note": "Suitcases laid flat",
+      "items": [
+        {
+          "id": "girly_suitcase",
+          "position": [
+            -0.3414996910095215,
+            0.7163895926475524,
+            -0.5253490970134735
+          ],
+          "rotationDegrees": [
+            -90,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.6479993820190431,
+            0.165779185295105,
+            0.43373315334320073
+          ],
+          "support": []
+        },
+        {
+          "id": "royal_suitcase",
+          "position": [
+            0.3414996910095216,
+            0.716389512181282,
+            -0.5253490970134735
+          ],
+          "rotationDegrees": [
+            -90,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.6479993820190431,
+            0.1657790243625641,
+            0.43443610668182375
+          ],
+          "support": []
+        },
+        {
+          "id": "radio",
+          "position": [
+            0.0,
+            0.8303280747532844,
+            -0.9857180533409119
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6300000250339508,
+            0.3936561495065689,
+            0.14630180597305298
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/16_perspective.png",
+      "top": "individual/16_top.png"
+    },
+    {
+      "number": 17,
+      "title": "Medkit + DeadBody L2",
+      "note": "",
+      "items": [
+        {
+          "id": "deadbody_l2",
+          "position": [
+            0.32,
+            0.8296646080017089,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.47547340393066406,
+            0.39232921600341797,
+            1.7200000286102295
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            -0.32,
+            0.9129983386993408,
+            -0.48
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/17_perspective.png",
+      "top": "individual/17_top.png"
+    },
+    {
+      "number": 18,
+      "title": "Washing Machine + Blue Drum",
+      "note": "",
+      "items": [
+        {
+          "id": "washing_machine",
+          "position": [
+            0.0,
+            1.0918350419998168,
+            -0.36805523490905756
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7229213714599609,
+            0.9166700839996338,
+            0.8899998664855957
+          ],
+          "support": []
+        },
+        {
+          "id": "blue_drum",
+          "position": [
+            0.0,
+            1.0678478679656982,
+            -1.188499933242798
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000000238418579,
+            0.8686957359313965,
+            0.5108895301818848
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/18_perspective.png",
+      "top": "individual/18_top.png"
+    },
+    {
+      "number": 19,
+      "title": "Blue Drum + Red Luggage",
+      "note": "",
+      "items": [
+        {
+          "id": "luggage_red",
+          "position": [
+            -0.3175000119209289,
+            1.260203143119812,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5800004005432129,
+            1.253406286239624,
+            0.2944614887237549
+          ],
+          "support": []
+        },
+        {
+          "id": "blue_drum",
+          "position": [
+            0.3075002002716065,
+            1.0678478679656982,
+            -0.6835
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000000238418579,
+            0.8686957359313965,
+            0.5108895301818848
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/19_perspective.png",
+      "top": "individual/19_top.png"
+    },
+    {
+      "number": 20,
+      "title": "Fridge + Blue Luggage",
+      "note": "",
+      "items": [
+        {
+          "id": "fridge",
+          "position": [
+            -0.16,
+            1.39005996799469,
+            -0.44626913642883304
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7861518859863281,
+            1.5131199359893799,
+            0.8899999260902405
+          ],
+          "support": []
+        },
+        {
+          "id": "luggage_blue",
+          "position": [
+            0.2,
+            1.260203381538391,
+            -1.21849996304512
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5799999237060547,
+            1.2534067630767822,
+            0.294461727142334
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/20_perspective.png",
+      "top": "individual/20_top.png"
+    },
+    {
+      "number": 21,
+      "title": "Washing Machine + Girly Suitcase + Radio",
+      "note": "Suitcase laid flat",
+      "items": [
+        {
+          "id": "washing_machine",
+          "position": [
+            0.0,
+            1.0918350419998168,
+            -0.4066334233283997
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7229213714599609,
+            0.9166700839996338,
+            0.8899998664855957
+          ],
+          "support": []
+        },
+        {
+          "id": "girly_suitcase",
+          "position": [
+            -0.33250001251697536,
+            0.7163895926475524,
+            -1.188499933242798
+          ],
+          "rotationDegrees": [
+            -90,
+            0.0,
+            0
+          ],
+          "boundsSize": [
+            0.6479993820190431,
+            0.165779185295105,
+            0.43373315334320073
+          ],
+          "support": []
+        },
+        {
+          "id": "radio",
+          "position": [
+            0.3414996910095216,
+            0.8303280747532844,
+            -1.188499933242798
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6300000250339508,
+            0.3936561495065689,
+            0.14630180597305298
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/21_perspective.png",
+      "top": "individual/21_top.png"
+    },
+    {
+      "number": 22,
+      "title": "Radio \u00d74",
+      "note": "",
+      "items": [
+        {
+          "id": "radio",
+          "position": [
+            -0.33250001251697536,
+            0.8303280747532844,
+            -0.4853490970134735
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6300000250339508,
+            0.3936561495065689,
+            0.14630180597305298
+          ],
+          "support": []
+        },
+        {
+          "id": "radio",
+          "position": [
+            0.3325000125169755,
+            0.8303280747532844,
+            -0.4853490970134735
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6300000250339508,
+            0.3936561495065689,
+            0.14630180597305298
+          ],
+          "support": []
+        },
+        {
+          "id": "radio",
+          "position": [
+            -0.33250001251697536,
+            0.8303280747532844,
+            -0.8816509029865265
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6300000250339508,
+            0.3936561495065689,
+            0.14630180597305298
+          ],
+          "support": []
+        },
+        {
+          "id": "radio",
+          "position": [
+            0.3325000125169755,
+            0.8303280747532844,
+            -0.8816509029865265
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6300000250339508,
+            0.3936561495065689,
+            0.14630180597305298
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/22_perspective.png",
+      "top": "individual/22_top.png"
+    },
+    {
+      "number": 23,
+      "title": "White Luggage \u00d72 + Radio",
+      "note": "",
+      "items": [
+        {
+          "id": "luggage_white",
+          "position": [
+            -0.3074999618530273,
+            1.2602038583755493,
+            -0.5003490970134735
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5799999237060547,
+            1.2534077167510986,
+            0.294461727142334
+          ],
+          "support": []
+        },
+        {
+          "id": "luggage_white",
+          "position": [
+            0.3074999618530274,
+            1.2602038583755493,
+            -0.5003490970134735
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.5799999237060547,
+            1.2534077167510986,
+            0.294461727142334
+          ],
+          "support": []
+        },
+        {
+          "id": "radio",
+          "position": [
+            0.0,
+            0.8303280747532844,
+            -0.940730863571167
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6300000250339508,
+            0.3936561495065689,
+            0.14630180597305298
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/23_perspective.png",
+      "top": "individual/23_top.png"
+    },
+    {
+      "number": 24,
+      "title": "Medkit \u00d72 + Gas Cylinder",
+      "note": "",
+      "items": [
+        {
+          "id": "gas_cylinder",
+          "position": [
+            -0.325,
+            1.1575068435668945,
+            -0.68
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.6000003814697266,
+            1.048013687133789,
+            0.5678513050079346
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            0.315,
+            0.9129983386993408,
+            -0.37
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            0.315,
+            0.9129983386993408,
+            -1.015
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/24_perspective.png",
+      "top": "individual/24_top.png"
+    },
+    {
+      "number": 25,
+      "title": "Fridge + Medkit \u00d72",
+      "note": "",
+      "items": [
+        {
+          "id": "fridge",
+          "position": [
+            -0.1,
+            1.39005996799469,
+            -0.40564217185974116
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.7861518859863281,
+            1.5131199359893799,
+            0.8899999260902405
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            -0.2274999934434891,
+            0.9129983386993408,
+            -1.17849996304512
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        },
+        {
+          "id": "medkit",
+          "position": [
+            0.2274999934434891,
+            0.9129983386993408,
+            -1.17849996304512
+          ],
+          "rotationDegrees": [
+            0,
+            180.0,
+            0
+          ],
+          "boundsSize": [
+            0.41999998688697815,
+            0.5589966773986816,
+            0.4557156562805176
+          ],
+          "support": []
+        }
+      ],
+      "perspective": "individual/25_perspective.png",
+      "top": "individual/25_top.png"
+    }
+  ]
+}

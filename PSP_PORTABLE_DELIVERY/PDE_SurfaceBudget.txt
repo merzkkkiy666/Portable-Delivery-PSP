@@ -1,0 +1,12 @@
+Portable Delivery BUILD 76 surface budget
+Effective terrain/collision step: 2 m
+Height samples: 257 x 257
+Surface chunks: 369
+Surface triangles: 150893
+Render vertex buffers (unindexed upper bound): 10864296 bytes
+Height field: 264196 bytes
+Surface buffer budget: 12582912 bytes
+Runtime BUILD64 compacts repeated terrain/road vertices without reducing geometry.
+Building, cargo, character, texture and engine memory are additional.
+A 0.5 m grid uses roughly four times the triangles of a 1 m grid.
+Use step 1 for initial large-world performance tests; 0.5 remains supported within the budget.

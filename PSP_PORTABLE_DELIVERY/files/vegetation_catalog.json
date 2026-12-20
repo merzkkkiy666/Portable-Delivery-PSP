@@ -1,0 +1,437 @@
+{
+  "version": 23,
+  "items": [
+    {
+      "id": 0,
+      "source": "tree_01",
+      "prefab": "Tree_1",
+      "displayName": "Snow tree",
+      "category": "Trees",
+      "mesh": "vegetation_0.ply",
+      "size": [
+        3.2240722037907195,
+        6.0,
+        2.6380891848619594
+      ],
+      "triangles": 400,
+      "sourceTriangles": 568,
+      "solid": true,
+      "colliderCenter": [
+        0.01836494356393814,
+        1.44,
+        0.06405475735664368
+      ],
+      "colliderSize": [
+        0.25197313725948334,
+        2.88,
+        0.29071512818336487
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 1,
+      "source": "small_tree_01",
+      "prefab": "Tree_2",
+      "displayName": "Small snow tree",
+      "category": "Trees",
+      "mesh": "vegetation_1.ply",
+      "size": [
+        3.9917147715800887,
+        3.7,
+        4.1006395976916075
+      ],
+      "triangles": 136,
+      "sourceTriangles": 136,
+      "solid": true,
+      "colliderCenter": [
+        0.0,
+        0.888,
+        0.0
+      ],
+      "colliderSize": [
+        0.3799999952316284,
+        1.776,
+        0.3799999952316284
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 2,
+      "source": "small_tree_02",
+      "prefab": "Tree_3",
+      "displayName": "Small snow tree 2",
+      "category": "Trees",
+      "mesh": "vegetation_2.ply",
+      "size": [
+        4.100482646577732,
+        4.3999999999999995,
+        4.2123758754150895
+      ],
+      "triangles": 228,
+      "sourceTriangles": 228,
+      "solid": true,
+      "colliderCenter": [
+        0.0,
+        1.0559999999999998,
+        0.0
+      ],
+      "colliderSize": [
+        0.3799999952316284,
+        2.1119999999999997,
+        0.3799999952316284
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 3,
+      "source": "big_tree_01",
+      "prefab": "Tree_4",
+      "displayName": "Large snow tree",
+      "category": "Trees",
+      "mesh": "vegetation_3.ply",
+      "size": [
+        5.8228522707272035,
+        9.0,
+        5.644772336189609
+      ],
+      "triangles": 620,
+      "sourceTriangles": 984,
+      "solid": true,
+      "colliderCenter": [
+        0.03188914805650711,
+        2.16,
+        -0.02187412977218628
+      ],
+      "colliderSize": [
+        0.2249021977186203,
+        4.32,
+        0.2596939504146576
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 4,
+      "source": "spiky_tree",
+      "prefab": "Tree_5",
+      "displayName": "Snow pine",
+      "category": "Trees",
+      "mesh": "vegetation_4.ply",
+      "size": [
+        4.522262101935682,
+        7.000000000000001,
+        4.552789400134311
+      ],
+      "triangles": 800,
+      "sourceTriangles": 2552,
+      "solid": true,
+      "colliderCenter": [
+        0.0,
+        1.6800000000000002,
+        0.0
+      ],
+      "colliderSize": [
+        0.3799999952316284,
+        3.3600000000000003,
+        0.3799999952316284
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 6,
+      "source": "trunk_01",
+      "prefab": "Trunk_1",
+      "displayName": "Branched trunk",
+      "category": "Trunks",
+      "mesh": "vegetation_6.ply",
+      "size": [
+        3.768583531585557,
+        3.6,
+        3.031714366267136
+      ],
+      "triangles": 172,
+      "sourceTriangles": 172,
+      "solid": true,
+      "colliderCenter": [
+        -0.08312409743666649,
+        1.8,
+        -0.1749433521181345
+      ],
+      "colliderSize": [
+        0.33798474818468094,
+        3.6,
+        0.3902709595859051
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 7,
+      "source": "trunk_02",
+      "prefab": "Trunk_2",
+      "displayName": "Tall trunk",
+      "category": "Trunks",
+      "mesh": "vegetation_7.ply",
+      "size": [
+        0.36893099292495185,
+        3.6,
+        0.3902709584331487
+      ],
+      "triangles": 68,
+      "sourceTriangles": 68,
+      "solid": true,
+      "colliderCenter": [
+        0.005401246249675751,
+        1.8,
+        0.0
+      ],
+      "colliderSize": [
+        0.33798401057720184,
+        3.6,
+        0.3902709484100342
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 8,
+      "source": "trunk_03",
+      "prefab": "Trunk_3",
+      "displayName": "Broken trunk",
+      "category": "Trunks",
+      "mesh": "vegetation_8.ply",
+      "size": [
+        0.3961425470335567,
+        1.6,
+        0.433829126289881
+      ],
+      "triangles": 40,
+      "sourceTriangles": 40,
+      "solid": true,
+      "colliderCenter": [
+        -0.011519357562065125,
+        0.8,
+        0.01654435694217682
+      ],
+      "colliderSize": [
+        0.3731038272380829,
+        1.6,
+        0.400740385055542
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 9,
+      "source": "trunk_04",
+      "prefab": "Trunk_4",
+      "displayName": "Stump",
+      "category": "Trunks",
+      "mesh": "vegetation_9.ply",
+      "size": [
+        0.7267941343546686,
+        1.3,
+        0.795937557754489
+      ],
+      "triangles": 40,
+      "sourceTriangles": 40,
+      "solid": true,
+      "colliderCenter": [
+        -0.02113381028175354,
+        0.65,
+        0.030353620648384094
+      ],
+      "colliderSize": [
+        0.65,
+        1.3,
+        0.65
+      ],
+      "drawDistance": 100
+    },
+    {
+      "id": 10,
+      "source": "grass_01",
+      "prefab": "Grass_1",
+      "displayName": "Snow grass",
+      "category": "Grass",
+      "mesh": "vegetation_10.ply",
+      "size": [
+        0.5208849906921387,
+        0.5,
+        0.5208849906921387
+      ],
+      "triangles": 8,
+      "sourceTriangles": 8,
+      "solid": false,
+      "colliderCenter": [
+        0,
+        0,
+        0
+      ],
+      "colliderSize": [
+        0,
+        0,
+        0
+      ],
+      "drawDistance": 40
+    },
+    {
+      "id": 11,
+      "source": "gras)91",
+      "prefab": "Grass_2",
+      "displayName": "Snow grass 2",
+      "category": "Grass",
+      "mesh": "vegetation_11.ply",
+      "size": [
+        0.5208849906921387,
+        0.5,
+        0.5208849906921387
+      ],
+      "triangles": 8,
+      "sourceTriangles": 8,
+      "solid": false,
+      "colliderCenter": [
+        0,
+        0,
+        0
+      ],
+      "colliderSize": [
+        0,
+        0,
+        0
+      ],
+      "drawDistance": 40
+    },
+    {
+      "id": 12,
+      "source": "grass_01.002",
+      "prefab": "Grass_3",
+      "displayName": "Dry grass",
+      "category": "Grass",
+      "mesh": "vegetation_12.ply",
+      "size": [
+        0.5208849906921387,
+        0.5,
+        0.5208849906921387
+      ],
+      "triangles": 8,
+      "sourceTriangles": 8,
+      "solid": false,
+      "colliderCenter": [
+        0,
+        0,
+        0
+      ],
+      "colliderSize": [
+        0,
+        0,
+        0
+      ],
+      "drawDistance": 40
+    },
+    {
+      "id": 13,
+      "source": "long_grass_01",
+      "prefab": "Grass_4",
+      "displayName": "Low grass patch",
+      "category": "Grass",
+      "mesh": "vegetation_13.ply",
+      "size": [
+        2.0494823455810547,
+        0.133259154856205,
+        2.067249298095703
+      ],
+      "triangles": 32,
+      "sourceTriangles": 32,
+      "solid": false,
+      "colliderCenter": [
+        0,
+        0,
+        0
+      ],
+      "colliderSize": [
+        0,
+        0,
+        0
+      ],
+      "drawDistance": 40
+    },
+    {
+      "id": 14,
+      "source": "long_grass_02",
+      "prefab": "Grass_5",
+      "displayName": "Tall grass patch",
+      "category": "Grass",
+      "mesh": "vegetation_14.ply",
+      "size": [
+        1.972773551940918,
+        0.5538930296897888,
+        1.9831929206848145
+      ],
+      "triangles": 32,
+      "sourceTriangles": 32,
+      "solid": false,
+      "colliderCenter": [
+        0,
+        0,
+        0
+      ],
+      "colliderSize": [
+        0,
+        0,
+        0
+      ],
+      "drawDistance": 40
+    },
+    {
+      "id": 15,
+      "source": "grass_01.001",
+      "prefab": "Grass_6",
+      "displayName": "Small ground detail",
+      "category": "Grass",
+      "mesh": "vegetation_15.ply",
+      "size": [
+        0.8639139626418184,
+        0.039390933263588286,
+        0.9
+      ],
+      "triangles": 4,
+      "sourceTriangles": 4,
+      "solid": false,
+      "colliderCenter": [
+        0,
+        0,
+        0
+      ],
+      "colliderSize": [
+        0,
+        0,
+        0
+      ],
+      "drawDistance": 40
+    },
+    {
+      "id": 16,
+      "source": "bush_01",
+      "prefab": "Bush_1",
+      "displayName": "Snow bush",
+      "category": "Grass",
+      "mesh": "vegetation_16.ply",
+      "size": [
+        0.9373175227644993,
+        0.9,
+        0.9737079638205948
+      ],
+      "triangles": 48,
+      "sourceTriangles": 48,
+      "solid": false,
+      "colliderCenter": [
+        0,
+        0,
+        0
+      ],
+      "colliderSize": [
+        0,
+        0,
+        0
+      ],
+      "drawDistance": 40
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+PDD1
+NAME
+Nikita
+Никита
+GREET 2
+PHRASE 1
+Hey, kid!
+Здаров, шкед!
+PHRASE 1
+What's good, kid?
+Ну шо ты, шкед?
+STORY 5
+ORDER 1
+PHRASE 6
+Ooh! Kolya, is that you?
+Ооо! Колян, это ты?
+Wait, you're definitely not Kolya. Ahh... you're the delivery guy, got it. Sorry, nobody but Kolya ever came here.
+Стоп, ты точно не Коля. Ааа... ты доставщик, я понял. Сорян, просто сюда, кроме Коли, никто не заходил.
+See, the locals don't like me much. I tend to say stuff I shouldn't when I'm drunk...
+Видишь ли, местные не особо меня любят. Я просто могу много лишнего наговорить по пьяни...
+And I'm drunk pretty much always...
+А пьяный я почти всегда...
+So I end up sitting here alone. Not that I'm complaining. I'm fine on my own.
+Вот и приходится сидеть тут одному. В целом, я не жалуюсь. Мне и одному неплохо.
+And now you've shown up! So I've got company now!
+А теперь еще ты появился! Так что теперь у меня есть компания!
+ORDER 2
+PHRASE 5
+So how do you feel about drinking?
+Как ты вообще относишься к алкоголю?
+You know, I'm a pretty closed-off, unsociable guy...
+Знаешь, я сам по себе довольно закрытый и необщительный...
+But once I've had a drink, everything gets so easy. It's like I become the best version of myself!
+Но зато как выпью, то все становится так легко. Я будто становлюсь лучшей версией себя!
+I guess it's the only way I can relax and forget my problems...
+Пожалуй, это единственный для меня способ расслабиться и отвлечься от проблем...
+Too bad the problems don't get any smaller...
+Жаль вот только, что проблем от этого меньше не становится...
+ORDER 3
+PHRASE 4
+Oh, kid... I'm so glad at least you drop by now and then...
+Ох, шкед... Я так рад, что хоть ты иногда ко мне заглядываешь...
+Lots of people used to come by. Kolya... Nastya...
+Раньше ко мне много кто приходил. Коля... Настя...
+Too bad Kolya doesn't drink anymore, he was fun. And Nastya...
+Жаль, Коля больше не пьет, с ним было весело. А Настя...
+I don't want to think about it...
+Не хочу вспоминать...
+ORDER 4
+PHRASE 5
+I've been meaning to ask...
+Я все хотел спросить...
+Have you been by Nastya's cafe, by any chance? How's she doing?
+Ты не заезжал, случаем, к Насте в кафешку? Как она там?
+You know, she was so kind to me... We had a really good time together.
+Знаешь, она была так добра ко мне... Да и в целом, мы хорошо проводили время.
+One day I had a few too many and said a lot of things I shouldn't have... I hurt her...
+В один день я немного перебрал и наговорил много лишнего... Обидел её...
+I haven't seen her since...
+С тех пор-то я её больше и не видел...
+ORDER 5
+PHRASE 6
+Hey, kid!
+Слушай, шкед!
+I keep thinking, maybe I should apologize?
+Я все думаю, может, стоило бы извиниться?
+To Nastya, I mean. Make the first move, so to speak.
+Ну, перед Настей. Сделать первый шаг, так сказать.
+Stuff like this isn't easy for me. Neither is admitting I was wrong.
+Мне нелегко, конечно, такими делами заниматься. Да еще и признавать, что я был не прав.
+But man, kid... I felt so good around her...
+Но, блин, шкед... Мне было так хорошо рядом с ней...
+Maybe I fell for her, I don't know. All I know is I don't want to be a jerk in her eyes anymore.
+Возможно, я влюбился, я не знаю. Знаю только, что не хочу больше быть мудаком в её глазах.
+BYE 3
+PHRASE 1
+See ya, kid!
+Давай, шкед!
+PHRASE 1
+Cheers, kid!
+Твоё здоровье, шкед!
+PHRASE 1
+Here's to you, kid!
+За тебя, шкед!
+PAYMENT 1
+PHRASE 2
+Whatcha got there... *itemname?
+Че там, *itemname ?
+Gimme *itemprice.
+Давай *itemprice.
+END

@@ -1,0 +1,72 @@
+PDD1
+NAME
+Eugene
+Женя
+GREET 3
+PHRASE 1
+Hey, friend!
+Здарова, друг!
+PHRASE 1
+Wassup, bro!
+Че как, братан?
+PHRASE 1
+Yo!
+Дароу!
+STORY 5
+ORDER 1
+PHRASE 4
+You must be the new delivery guy!
+Ты, должно быть, новый доставщик!
+I'm Eugene! Call me Gene! Nice to meet ya!
+Я - Жека! Оч приятно!
+You're a brave one, doing deliveries in conditions like these... and for that kind of pay.
+А ты смельчак, раз уж решил работать доставщиком в таких условиях... да еще и с такой зарплатой.
+Anyway, it was pretty boring around here without you, so I'm sure everybody will be glad to see you.
+В любом случае, без тебя нам тут было довольно скучно, так что я уверен - все тебе тут будут рады.
+ORDER 2
+PHRASE 3
+This job is gonna kill me... It's sooo boring here...
+Эта работа меня доканает... Тут просто до смерти скучно...
+I wish I could do something I love and get paid for it...
+Хотел бы я заниматься своим любимым делом и получать за это деньги...
+Too bad I still haven't figured out what that is...
+Жаль, что любимого дела у меня до сих пор нет...
+ORDER 3
+PHRASE 3
+Have you been to the bar yet?
+Ты уже бывал в баре?
+I used to like a drink, but then I decided to quit.
+Раньше я любил выпить, но потом решил завязать с алкоголем.
+If you're at the bar, say hi to Nikita for me! Hope he hasn't drunk his brains out yet.
+Если будешь в баре, передавай Никитосу привет! Надеюсь, он еще не пропил все мозги.
+ORDER 4
+PHRASE 2
+Have you seen Requiem for a Dream?
+Смотрел фильм Реквием по мечте?
+Better not. It'd be way too heavy for you.
+Лучше не смотри, для тебя он будет слишком тяжелый.
+ORDER 5
+PHRASE 3
+Ever wonder why we even work?
+Ты когда-нибудь задумывался о том, зачем мы вообще работаем?
+Like, we're foxes...
+Типа, мы же лисы...
+Work sucks! I wasn't born for this!
+Работать вообще отстой! Я был рожден не для этого!
+BYE 3
+PHRASE 1
+See ya!
+Бывай!
+PHRASE 1
+Aight, bye.
+Лан, пока.
+PHRASE 1
+Bye.
+Пока.
+PAYMENT 1
+PHRASE 2
+What do we got here... *itemname.
+Так, что тут у нас... *itemname.
+That will be *itemprice.
+С тебя *itemprice.
+END

@@ -1,0 +1,58 @@
+{
+  "source": "Truck_Chan_PSX_v1.0",
+  "triangles": 4050,
+  "dimensions": [
+    1.752118,
+    1.73132,
+    3.3684439999999998
+  ],
+  "source_pivot": [
+    0.0,
+    -0.004655,
+    -1.764104
+  ],
+  "wheel_pivots": {
+    "truck_wheel_back_left": [
+      0.644217,
+      0.26448050000000006,
+      -1.1201505
+    ],
+    "truck_wheel_back_right": [
+      -0.644217,
+      0.26448050000000006,
+      -1.1201505
+    ],
+    "truck_wheel_left": [
+      0.644217,
+      0.26448050000000006,
+      0.8529284999999999
+    ],
+    "truck_wheel_right": [
+      -0.644217,
+      0.26448050000000006,
+      0.8529284999999999
+    ]
+  },
+  "parts": {
+    "body": 1308,
+    "body_rust": 454,
+    "truck_wheel_back_left": 572,
+    "truck_wheel_back_right": 572,
+    "truck_wheel_left": 572,
+    "truck_wheel_right": 572
+  },
+  "textures": {
+    "truck": [
+      512,
+      512
+    ],
+    "rust": [
+      128,
+      128
+    ]
+  },
+  "plane_size": [
+    256,
+    256
+  ]
+}

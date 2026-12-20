@@ -1,0 +1,7 @@
+PDRS1 6
+fox_auto
+fox_cafe
+fox_pizza
+fuuuel_station
+pro_store
+tipsy_oyster_bar

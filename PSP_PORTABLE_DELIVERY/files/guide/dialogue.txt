@@ -1,0 +1,49 @@
+PDD1
+NAME
+Nicatlay
+Никотлай
+GREET 2
+PHRASE 1
+Hello there!
+Привет-привет!
+PHRASE 1
+Hey, delivery guy!
+Привет, доставщик.
+STORY 0
+BYE 2
+PHRASE 1
+Good luck on the road!
+Удачи на дороге!
+PHRASE 1
+See you soon.
+До встречи.
+TALK 4
+PHRASE 2
+They say the gas price changes depending on the time of day...
+Говорят, что цена на бензин отличается в зависимости от времени суток...
+If I were you, I'd definitely check it out.
+На твоем месте я бы обязательно это проверил.
+PHRASE 2
+It's freezing out here...
+Какой же тут дубак...
+Try not to stay outside for long, especially at night.
+Старайся не задерживаться на улице, особенно по ночам.
+PHRASE 3
+Nice little truck you've got!
+А прикольный грузовичок у тебя!
+I wanted to be a delivery guy too, just like you, but I can't... I've got paws, you know...
+Когда-то я тоже хотел стать доставщиком, как ты, но не могу... У меня же лапки...
+Take my advice: go easy on the gas in the snow - you'll burn more fuel.
+Мой тебе совет, не газуй сильно на снегу - расход будет больше.
+PHRASE 2
+When it's cold out, I like to have a little smoke. Warms me up a bit...
+Когда на улице холодно, я люблю сижечку покурить. Слегка согревает...
+But honestly, a sip of vodka is even better - now that really warms you up!
+А вообще, лучше водочки хлебнуть - вот что действительно согревает!
+PAYMENT 1
+PHRASE 2
+Well, well... *itemname.
+Так-так... *itemname.
+That will be *itemprice.
+Это будет стоить *itemprice.
+END

@@ -1,0 +1,26 @@
+PDT1 5
+coffee 200
+Coffee
+Кофе
+Perks you up and gives you energy.
+Бодрит и придаёт сил.
+energy_drink 150
+Energy drink
+Энергетик
+A quick boost that doesn't last long.
+Бодрит, но ненадолго.
+cigarettes 250
+Cigarettes
+Сигареты
+A little boost and a little warmth.
+Немного бодрят и слегка согревают.
+vodka 500
+Vodka
+Водка
+Warms you up nicely, perks you up a bit.
+Хорошо согревает и немного бодрит.
+lighter 4500
+Lighter
+Зажигалка
+A good lighter. It can set something on fire.
+Хорошая зажигалка. Может что-то поджечь.

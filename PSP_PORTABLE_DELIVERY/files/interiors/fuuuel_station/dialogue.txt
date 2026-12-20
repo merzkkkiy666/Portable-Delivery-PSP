@@ -1,0 +1,103 @@
+PDD1
+NAME
+Anthony
+Антон
+GREET 2
+PHRASE 1
+You again...
+Опять ты...
+PHRASE 1
+Still alive, huh?
+Ты еще живой?
+STORY 5
+ORDER 1
+PHRASE 6
+I'm the only one around here who sells gas.
+Я единственный, кто продает тут бензин.
+My gas is the worst quality, and it costs three times what it should!
+Мой бензин худшего качества, но зато стоит в три раза дороже, чем должен!
+And what are you gonna do about it? Nobody else around here sells gas!
+И что ты с этим сделаешь? Кроме меня, тут больше никто не продает бензин!
+HAHAHAHA! YOU WILL PAY!
+ХАХАХАХА! ТЫ БУДЕШЬ ПЛАТИТЬ!
+YOU'LL PAY EXACTLY WHAT I TELL YOU!!!!
+ПЛАТИТЬ РОВНО СТОЛЬКО, СКОЛЬКО Я СКАЖУ!!!!
+AHAHAHAHAHA!!!
+АХАХАХАХАХА!!!
+ORDER 2
+PHRASE 2
+God, you get on my nerves...
+Как же ты меня бесишь...
+Why did you even come here? You ruined my mood!
+И зачем ты только пришел? Испортил мне настроение!
+ORDER 3
+PHRASE 2
+Honestly, I thought you'd crashed and died.
+Честно, я думал, ты разбился насмерть.
+Who even gave you a license? You drive like a brain-dead goat!
+Кто вообще дал тебе права? Ты водишь как баран!
+ORDER 4
+PHRASE 2
+Honestly, I thought you'd crashed and died.
+Честно, я думал, ты разбился насмерть.
+Who even gave you a license? You drive like a brain-dead goat!
+Кто вообще дал тебе права? Ты водишь как баран!
+ORDER 5
+PHRASE 3
+Listen, just get lost already, will you?
+Слушай, свали уже, а?
+I'm not in the mood! Spare me your presence.
+Я не в настроении! Избавь меня от своего присутствия.
+Ugh, you're disgusting!
+Какой же ты мерзкий!
+BYE 2
+PHRASE 1
+Hope I never see you again!
+Надеюсь, больше не увидимся!
+PHRASE 1
+Don't come back without money!
+Без денег не возвращайся!
+REFUEL 2
+PHRASE 5
+You need *liters liters?
+Тебе надо *liters ?
+My grandma taught me to smell money from a mile away!
+Знаешь, моя бабушка-еврейка научила меня видеть, сколько у людей денег!
+I know you've got *balance!
+Я знаю, что у тебя есть *balance !
+So I'm charging you *gasprice a liter!
+Так что я возьму с тебя *gasprice за литр!
+Now cough up *totalgasprice!
+Таки гони мне *totalgasprice !
+PHRASE 5
+So, *liters liters?
+Значит, *liters ?
+I see... I see...
+Вижу... вижу...
+I see... *balance in your pocket...
+Вижу... *balance в твоем кармане...
+HAHAHAHA! Today you're paying...
+ХАХАХАХА! Сегодня с тебя...
+*gasprice a liter! Hand over *totalgasprice!
+*gasprice за литр! Давай сюда *totalgasprice !
+NOMONEY 1
+PHRASE 1
+Wha?! Huh?! Buddy, I don't serve bums. Go get a job!
+Шо?! Каво?! Вась, я бомжей не обслуживаю. Иди работай!
+FULL 1
+PHRASE 1
+Where are you gonna put it? Not another drop will fit!
+Да куда тебе? Не влезет больше!
+NOTRUCK 1
+PHRASE 2
+What, am I supposed to fill you up over Bluetooth?
+Я тебя шо, по блютузу заправлять должен?
+Bring your bucket of bolts closer!
+Подгони свое ведро поближе!
+PAYMENT 1
+PHRASE 2
+Well, well... *itemname.
+Так-так... *itemname.
+That will be *itemprice.
+Это будет стоить *itemprice.
+END
