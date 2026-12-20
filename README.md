@@ -1,27 +1,21 @@
-<p align="center"><img src="images/cover.png" width="720" alt="Portable Delivery"></p>
+<p align="center"><img src="images/cover.png" width="100%" alt="Portable Delivery"></p>
 
 # Portable Delivery
 
-A delivery game for the PSP. You drive a small truck around a snowy town and deliver orders.
+[Русский](#русский) · [Installation](#installation) · [Controls](#controls)
 
-[Русский](#русский)
+A delivery game for the PSP. Just you, a tiny truck and a snowy mountain town.
 
-No build to download yet. The demo will be posted in [Releases](../../releases).
+Take a job at the terminal, load up and hit the road. Nothing’s tied down. Take a hairpin at 80 km/h and good luck finding your damn cargo. You only get paid for what you deliver.
 
-## About
+Stop for gas, grab a coffee and chat with the locals. Try not to freeze your ass off.
 
-Take an order in the terminal, pick up the cargo, drive it to the customer, get paid. The cargo is not fixed in the bed: take a corner too fast and it falls out, and lost cargo is not paid for.
-
-Cargo: boxes, tires, crates of bottles, coffee sacks, pizza boxes.
-
-You can get out of the truck, go into shops and talk to the locals. Keep an eye on fuel, energy and the cold.
-
-The game is in English and Russian.
+**English / Russian** · The demo will be posted in [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases).
 
 ## Screenshots
 
 <table>
-<tr><td><img src="images/road.jpg" alt="Driving with two coffee sacks in the bed"></td><td><img src="images/town.jpg" alt="The truck in town"></td></tr>
+<tr><td><img src="images/road.jpg" alt="On the mountain road"></td><td><img src="images/town.jpg" alt="The truck in town"></td></tr>
 <tr><td><img src="images/campfire.jpg" alt="A talk by the campfire"></td><td><img src="images/shop.jpg" alt="In the shop"></td></tr>
 <tr><td><img src="images/cafe.jpg" alt="In the cafe"></td><td><img src="images/orders.jpg" alt="The order list"></td></tr>
 </table>
@@ -32,7 +26,7 @@ The game is in English and Russian.
 
 You need a PSP that runs homebrew and about 100 MB on the memory card.
 
-1. Download the game archive from [Releases](../../releases) (not "Source code").
+1. Download the game archive from [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases) (not "Source code").
 2. Copy the `PSP_PORTABLE_DELIVERY` folder to `PSP/GAME/` on the memory card.
 3. Start the game from **Game → Memory Stick**.
 
@@ -62,30 +56,26 @@ The game saves after a completed delivery.
 - Music: elevchyt, Mario Nunez, illutrator, Hatie
 - Libraries: M3D, OSLib Modv2 (GPLv2), PSPSDK, libmikmod, libpng, zlib
 
-Report bugs in [Issues](../../issues).
+Report bugs in [Issues](https://github.com/merzkkkiy666/Portable-Delivery-PSP/issues).
 
 ---
 
 # Русский
 
-Игра про доставку для PSP. Вы ездите на грузовичке по заснеженному городу и развозите заказы.
+[English](#portable-delivery) · [Установка](#установка) · [Управление](#управление)
 
-Скачать пока нечего. Демо появится в [Releases](../../releases).
+Игра про доставку на PSP. У тебя маленький грузовичок и целый город в заснеженных горах.
 
-## Об игре
+Берёшь заказ в терминале, грузишься и едешь. В кузове ничего не закреплено. Влетел в поворот на 80 — и хрен знает, в каком сугробе теперь твой заказ. Платят только за то, что довёз.
 
-Берёте заказ в терминале, забираете груз, везёте клиенту, получаете деньги. Груз в кузове не закреплён: войдёте в поворот слишком быстро – вылетит, а за потерянное не платят.
+По пути можно заправиться, выпить кофе и поболтать с местными. Главное — задницу не отморозить.
 
-Что возим: коробки, шины, ящики с бутылками, мешки с кофе, пиццу.
-
-Можно выйти из машины, зайти в магазин, поговорить с жителями. Нужно следить за топливом, энергией и холодом.
-
-Игра на русском и английском.
+**Русский / English** · Демку выложу в [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases).
 
 ## Скриншоты
 
 <table>
-<tr><td><img src="images/road.jpg" alt="Поездка с двумя мешками кофе в кузове"></td><td><img src="images/town.jpg" alt="Грузовик в городе"></td></tr>
+<tr><td><img src="images/road.jpg" alt="На горной дороге"></td><td><img src="images/town.jpg" alt="Грузовик в городе"></td></tr>
 <tr><td><img src="images/campfire.jpg" alt="Разговор у костра"></td><td><img src="images/shop.jpg" alt="В магазине"></td></tr>
 <tr><td><img src="images/cafe.jpg" alt="В кофейне"></td><td><img src="images/orders.jpg" alt="Список заказов"></td></tr>
 </table>
@@ -96,7 +86,7 @@ Report bugs in [Issues](../../issues).
 
 Нужна прошитая PSP и около 100 МБ на карте памяти.
 
-1. Скачайте архив с игрой в [Releases](../../releases) (не «Source code»).
+1. Скачайте архив с игрой в [Releases](https://github.com/merzkkkiy666/Portable-Delivery-PSP/releases) (не «Source code»).
 2. Скопируйте папку `PSP_PORTABLE_DELIVERY` в `PSP/GAME/` на карте памяти.
 3. Запустите игру: **Игра → Memory Stick**.
 
@@ -126,4 +116,4 @@ Report bugs in [Issues](../../issues).
 - Музыка: elevchyt, Mario Nunez, illutrator, Hatie
 - Библиотеки: M3D, OSLib Modv2 (GPLv2), PSPSDK, libmikmod, libpng, zlib
 
-Об ошибках пишите в [Issues](../../issues).
+Об ошибках пишите в [Issues](https://github.com/merzkkkiy666/Portable-Delivery-PSP/issues).
