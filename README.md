@@ -2,20 +2,21 @@
 
 # Portable Delivery
 
-**A moody winter delivery game for the Sony PSP.** Drive a small truck through a snowy mountain town, keep the cargo in the bed, and try not to slide off the road.
+A delivery game for the PSP. You drive a small truck around a snowy town and deliver orders.
 
-**English** · [Русский](#русский)
+[Русский](#русский)
 
-> **Status:** in development, no public build yet. The demo will appear on the [Releases](../../releases) page.
+No build to download yet. The demo will be posted in [Releases](../../releases).
 
 ## About
 
-- **Driving with weight.** Snow, ice, hills and drifts. Some roads have no railing.
-- **Physical cargo.** Boxes, fridges and barrels slide, tip over and fall out. What you lose, you don't get paid for.
-- **Deliveries.** Pick an order, collect the cargo, bring it to the customer.
-- **On foot too.** Leave the truck, walk into shops and talk to the locals.
-- **Cold and weather.** Overcast days, blizzards, dark nights and campfires to warm up by.
-- **Two languages.** English and Russian.
+Take an order in the terminal, pick up the cargo, drive it to the customer, get paid. The cargo is not fixed in the bed: take a corner too fast and it falls out, and lost cargo is not paid for.
+
+Cargo: boxes, tires, crates of bottles, coffee sacks, pizza boxes.
+
+You can get out of the truck, go into shops and talk to the locals. Keep an eye on fuel, energy and the cold.
+
+The game is in English and Russian.
 
 ## Screenshots
 
@@ -27,62 +28,59 @@
 
 <p align="center"><img src="images/map.jpg" width="480" alt="The map"></p>
 
-## Requirements
-
-- A PSP that can run homebrew. The game targets every model, including the PSP-1000 with 32 MB of RAM.
-- About 100 MB free on the memory card.
-
 ## Installation
 
-1. Download the game archive from [Releases](../../releases). Take the game archive, not "Source code": GitHub adds that link by itself, and it only contains this page.
-2. Unpack it and copy the whole `PSP_PORTABLE_DELIVERY` folder to `PSP/GAME/` on the memory card. `EBOOT.PBP` does not work without the `files` folder next to it.
-3. On the PSP, open **Game → Memory Stick** and start Portable Delivery.
+You need a PSP that runs homebrew and about 100 MB on the memory card.
 
-The save is kept in the game folder. Keep the `PDE_Save` files when you update.
+1. Download the game archive from [Releases](../../releases) (not "Source code").
+2. Copy the `PSP_PORTABLE_DELIVERY` folder to `PSP/GAME/` on the memory card.
+3. Start the game from **Game → Memory Stick**.
+
+When updating, keep the `PDE_Save` files: that is your save.
 
 ## Controls
 
 | Button | In the truck | On foot |
 |---|---|---|
-| Analog stick / ← → | Steer | Walk (all four arrows) |
-| ✕ | Accelerate | Talk, use |
+| Stick / D-pad | Steer (left, right) | Walk |
+| ✕ | Gas | Talk, use |
 | □ | Brake, reverse | |
 | R | Handbrake | |
 | L + stick | Look around | Look around |
 | ○ | Headlights | |
 | △ | Get out | Get in |
-| ↑ / ↓ | Next song / map | |
-| START | Menu and orders | Menu and orders |
+| D-pad up | Next song | |
+| D-pad down | Map | |
+| START | Terminal | Terminal |
 
-The game saves after a successful delivery.
+The game saves after a completed delivery.
 
 ## Credits
 
-- **Game by:** Nikita Bushnyak (merzkkkiy)
-- **3D models:** Puck, Kasuga, donmir
-- **Music:** elevchyt, Mario Nunez, illutrator, Hatie
-- **Built with:** M3D, OSLib Modv2 (GPLv2), PSPSDK, libmikmod, libpng, zlib
+- Game: Nikita Bushnyak (merzkkkiy)
+- 3D models: Puck, Kasuga, donmir
+- Music: elevchyt, Mario Nunez, illutrator, Hatie
+- Libraries: M3D, OSLib Modv2 (GPLv2), PSPSDK, libmikmod, libpng, zlib
 
-Found a bug? Open an [issue](../../issues) and write your PSP model, the build number and what happened.
-
-This is a fan-made homebrew game. It is not affiliated with or endorsed by Sony.
+Report bugs in [Issues](../../issues).
 
 ---
 
 # Русский
 
-**Атмосферная игра про зимние доставки для Sony PSP.** Ведите маленький грузовик по заснеженному городку в горах, не растеряйте груз и постарайтесь не улететь с дороги.
+Игра про доставку для PSP. Вы ездите на грузовичке по заснеженному городу и развозите заказы.
 
-> **Состояние:** игра в разработке, сборки для скачивания пока нет. Демо появится на странице [Releases](../../releases).
+Скачать пока нечего. Демо появится в [Releases](../../releases).
 
 ## Об игре
 
-- **Езда с ощущением веса.** Снег, лёд, подъёмы и заносы. Ограждения есть не везде.
-- **Физический груз.** Коробки, холодильники и бочки скользят, падают и вылетают из кузова. За потерянное не платят.
-- **Доставки.** Выберите заказ, заберите груз и отвезите его клиенту.
-- **Пешком тоже можно.** Выходите из машины, заходите в магазины, говорите с жителями.
-- **Холод и погода.** Пасмурные дни, метели, тёмные ночи и костры, у которых можно согреться.
-- **Два языка.** Русский и английский.
+Берёте заказ в терминале, забираете груз, везёте клиенту, получаете деньги. Груз в кузове не закреплён: войдёте в поворот слишком быстро – вылетит, а за потерянное не платят.
+
+Что возим: коробки, шины, ящики с бутылками, мешки с кофе, пиццу.
+
+Можно выйти из машины, зайти в магазин, поговорить с жителями. Нужно следить за топливом, энергией и холодом.
+
+Игра на русском и английском.
 
 ## Скриншоты
 
@@ -94,42 +92,38 @@ This is a fan-made homebrew game. It is not affiliated with or endorsed by Sony.
 
 <p align="center"><img src="images/map.jpg" width="480" alt="Карта"></p>
 
-## Что нужно
-
-- PSP, на которой запускаются самодельные игры. Игра рассчитана на все модели, включая PSP-1000 с 32 МБ памяти.
-- Около 100 МБ свободного места на карте памяти.
-
 ## Установка
 
-1. Скачайте архив игры на странице [Releases](../../releases). Нужен именно архив игры, а не «Source code»: эту ссылку GitHub добавляет сам, в ней только эта страница.
-2. Распакуйте его и скопируйте папку `PSP_PORTABLE_DELIVERY` целиком в `PSP/GAME/` на карте памяти. Без папки `files` рядом `EBOOT.PBP` не работает.
-3. На PSP откройте **Игра → Memory Stick** и запустите Portable Delivery.
+Нужна прошитая PSP и около 100 МБ на карте памяти.
 
-Сохранение лежит в папке игры. При обновлении не удаляйте файлы `PDE_Save`.
+1. Скачайте архив с игрой в [Releases](../../releases) (не «Source code»).
+2. Скопируйте папку `PSP_PORTABLE_DELIVERY` в `PSP/GAME/` на карте памяти.
+3. Запустите игру: **Игра → Memory Stick**.
+
+При обновлении не удаляйте файлы `PDE_Save`, это сохранение.
 
 ## Управление
 
 | Кнопка | В машине | Пешком |
 |---|---|---|
-| Стик / ← → | Руль | Ходьба (все четыре стрелки) |
+| Стик / стрелки | Руль (влево, вправо) | Ходьба |
 | ✕ | Газ | Говорить, использовать |
 | □ | Тормоз, задний ход | |
 | R | Ручник | |
 | L + стик | Осмотреться | Осмотреться |
 | ○ | Фары | |
 | △ | Выйти | Сесть |
-| ↑ / ↓ | Следующая песня / карта | |
-| START | Меню и заказы | Меню и заказы |
+| Стрелка вверх | Следующий трек | |
+| Стрелка вниз | Карта | |
+| START | Терминал | Терминал |
 
-Игра сохраняется после успешной доставки.
+Игра сохраняется после выполненной доставки.
 
 ## Авторы
 
-- **Игру разработал:** Бушняк Никита (merzkkkiy)
-- **3D-модели:** Puck, Kasuga, donmir
-- **Музыка:** elevchyt, Mario Nunez, illutrator, Hatie
-- **Использовано:** M3D, OSLib Modv2 (GPLv2), PSPSDK, libmikmod, libpng, zlib
+- Игра: Бушняк Никита (merzkkkiy)
+- 3D-модели: Puck, Kasuga, donmir
+- Музыка: elevchyt, Mario Nunez, illutrator, Hatie
+- Библиотеки: M3D, OSLib Modv2 (GPLv2), PSPSDK, libmikmod, libpng, zlib
 
-Нашли ошибку? Создайте [issue](../../issues): укажите модель PSP, номер сборки и что случилось.
-
-Это любительская игра, она не связана с Sony.
+Об ошибках пишите в [Issues](../../issues).
